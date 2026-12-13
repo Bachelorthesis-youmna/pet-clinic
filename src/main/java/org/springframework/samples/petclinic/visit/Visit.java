@@ -25,7 +25,7 @@ import javax.validation.constraints.NotEmpty;
 import java.time.LocalDate;
 
 /**
- * Simple JavaBean domain object representing a visit.
+ * Simple JavaBean domain entity representing a visit.
  *
  * @author Ken Krebs
  * @author Dave Syer

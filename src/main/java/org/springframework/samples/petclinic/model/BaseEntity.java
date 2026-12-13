@@ -43,7 +43,7 @@ public class BaseEntity implements Serializable {
 		this.id = id;
 	}
 
-	public boolean isNew() {
+	public boolean isNewEntity() {
 		return this.id == null;
 	}
 

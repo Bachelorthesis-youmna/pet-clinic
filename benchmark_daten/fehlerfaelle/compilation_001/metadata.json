@@ -1,0 +1,6 @@
+{
+  "case_id": "compilation_001",
+  "branch": "benchmark/compilation_001",
+  "build_exit_code": 1,
+  "build_success": false
+}

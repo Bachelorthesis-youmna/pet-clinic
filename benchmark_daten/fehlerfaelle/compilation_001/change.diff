@@ -1,0 +1,39 @@
+diff --git a/src/main/java/org/springframework/samples/petclinic/model/BaseEntity.java b/src/main/java/org/springframework/samples/petclinic/model/BaseEntity.java
+index 3b47a95..4f2671c 100644
+--- a/src/main/java/org/springframework/samples/petclinic/model/BaseEntity.java
++++ b/src/main/java/org/springframework/samples/petclinic/model/BaseEntity.java
+@@ -43,7 +43,7 @@ public class BaseEntity implements Serializable {
+ 		this.id = id;
+ 	}
+ 
+-	public boolean isNew() {
++	public boolean isNewEntity() {
+ 		return this.id == null;
+ 	}
+ 
+diff --git a/src/main/java/org/springframework/samples/petclinic/vet/Vet.java b/src/main/java/org/springframework/samples/petclinic/vet/Vet.java
+index 7f61931..b0fa72e 100644
+--- a/src/main/java/org/springframework/samples/petclinic/vet/Vet.java
++++ b/src/main/java/org/springframework/samples/petclinic/vet/Vet.java
+@@ -24,7 +24,7 @@ import javax.xml.bind.annotation.XmlElement;
+ import java.util.*;
+ 
+ /**
+- * Simple JavaBean domain object representing a veterinarian.
++ * Simple JavaBean domain entity representing a veterinarian.
+  *
+  * @author Ken Krebs
+  * @author Juergen Hoeller
+diff --git a/src/main/java/org/springframework/samples/petclinic/visit/Visit.java b/src/main/java/org/springframework/samples/petclinic/visit/Visit.java
+index 239d605..b3bc5b9 100755
+--- a/src/main/java/org/springframework/samples/petclinic/visit/Visit.java
++++ b/src/main/java/org/springframework/samples/petclinic/visit/Visit.java
+@@ -25,7 +25,7 @@ import javax.validation.constraints.NotEmpty;
+ import java.time.LocalDate;
+ 
+ /**
+- * Simple JavaBean domain object representing a visit.
++ * Simple JavaBean domain entity representing a visit.
+  *
+  * @author Ken Krebs
+  * @author Dave Syer
