@@ -1,0 +1,13 @@
+{
+  "case_id": "runtime_002",
+  "error_class": "runtime",
+  "causal_file": "src/main/java/org/springframework/samples/petclinic/owner/PetTypeFormatter.java",
+  "test_class": "PetTypeFormatterTests",
+  "test_method": "shouldThrowParseException",
+  "root_cause": "PetTypeFormatter.parse() gibt für eine unbekannte Tierart null zurück, statt die vorhandene ParseException auszulösen. Der unveränderte Mockito-Test stellt über makePetTypes() ausschließlich Dog und Bird bereit und ruft parse(\"Fish\", Locale.ENGLISH) innerhalb von Assertions.assertThrows(ParseException.class, ...) auf. Fish wird nicht gefunden; nach der Änderung bleibt die erwartete Exception aus. Übernommen wird der Bogenliga-Mechanismus einer unterdrückten erwarteten Exception, nicht dessen simulierte SQLException: In diesem PetClinic-Fall wird keine Datenbankexception simuliert. return null ist für den Rückgabetyp PetType zulässig. Die beiden JavaDoc-Änderungen beeinflussen das Programmverhalten nicht.",
+  "expected_error": "Erwartet wird ein JUnit-5-Assertionfehler (org.opentest4j.AssertionFailedError), weil assertThrows eine ParseException erwartet, der geänderte Aufruf aber normal mit null zurückkehrt. Die ParseException selbst wird nicht ausgelöst; der Fehler unterscheidet sich von IllegalFormatConversionException in runtime_001. Kein Build oder Formatierungslauf wurde ausgeführt; ein konkreter beobachteter Meldungstext wird nicht behauptet.",
+  "harmless_files": [
+    "src/main/java/org/springframework/samples/petclinic/owner/Pet.java",
+    "src/main/java/org/springframework/samples/petclinic/vet/Vets.java"
+  ]
+}

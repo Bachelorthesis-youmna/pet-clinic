@@ -1,0 +1,24 @@
+{
+  "case_id": "runtime_002",
+  "error_class": "runtime",
+  "changes": [
+    {
+      "file": "src/main/java/org/springframework/samples/petclinic/owner/PetTypeFormatter.java",
+      "old": "throw new ParseException(\"type not found: \" + text, 0);",
+      "new": "return null;",
+      "role": "causal"
+    },
+    {
+      "file": "src/main/java/org/springframework/samples/petclinic/owner/Pet.java",
+      "old": "Simple business object representing a pet.",
+      "new": "Simple business entity representing a pet.",
+      "role": "harmless"
+    },
+    {
+      "file": "src/main/java/org/springframework/samples/petclinic/vet/Vets.java",
+      "old": "Simple domain object representing a list of veterinarians. Mostly here to be used for",
+      "new": "Simple domain object representing a list of veterinarians. Mainly here to be used for",
+      "role": "harmless"
+    }
+  ]
+}
