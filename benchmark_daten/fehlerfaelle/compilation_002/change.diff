@@ -1,0 +1,39 @@
+diff --git a/src/main/java/org/springframework/samples/petclinic/model/NamedEntity.java b/src/main/java/org/springframework/samples/petclinic/model/NamedEntity.java
+index 088e52e..93d10e9 100644
+--- a/src/main/java/org/springframework/samples/petclinic/model/NamedEntity.java
++++ b/src/main/java/org/springframework/samples/petclinic/model/NamedEntity.java
+@@ -20,7 +20,7 @@ import javax.persistence.MappedSuperclass;
+ 
+ /**
+  * Simple JavaBean domain object adds a name property to <code>BaseEntity</code>. Used as
+- * a base class for objects needing these properties.
++ * a base class for objects sharing these properties.
+  *
+  * @author Ken Krebs
+  * @author Juergen Hoeller
+diff --git a/src/main/java/org/springframework/samples/petclinic/vet/Specialty.java b/src/main/java/org/springframework/samples/petclinic/vet/Specialty.java
+index 3bd2fbe..cadf611 100644
+--- a/src/main/java/org/springframework/samples/petclinic/vet/Specialty.java
++++ b/src/main/java/org/springframework/samples/petclinic/vet/Specialty.java
+@@ -22,7 +22,7 @@ import javax.persistence.Table;
+ import java.io.Serializable;
+ 
+ /**
+- * Models a {@link Vet Vet's} specialty (for example, dentistry).
++ * Models a {@link Vet Vet's} specialty (for example, radiology).
+  *
+  * @author Juergen Hoeller
+  */
+diff --git a/src/main/java/org/springframework/samples/petclinic/vet/Vet.java b/src/main/java/org/springframework/samples/petclinic/vet/Vet.java
+index 7f61931..71b5a75 100644
+--- a/src/main/java/org/springframework/samples/petclinic/vet/Vet.java
++++ b/src/main/java/org/springframework/samples/petclinic/vet/Vet.java
+@@ -17,7 +17,7 @@ package org.springframework.samples.petclinic.vet;
+ 
+ import org.springframework.beans.support.MutableSortDefinition;
+ import org.springframework.beans.support.PropertyComparator;
+-import org.springframework.samples.petclinic.model.Person;
++import org.springframework.samples.petclinic.models.Person;
+ 
+ import javax.persistence.*;
+ import javax.xml.bind.annotation.XmlElement;

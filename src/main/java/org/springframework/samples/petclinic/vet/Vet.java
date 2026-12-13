@@ -17,7 +17,7 @@ package org.springframework.samples.petclinic.vet;
 
 import org.springframework.beans.support.MutableSortDefinition;
 import org.springframework.beans.support.PropertyComparator;
-import org.springframework.samples.petclinic.model.Person;
+import org.springframework.samples.petclinic.models.Person;
 
 import javax.persistence.*;
 import javax.xml.bind.annotation.XmlElement;
