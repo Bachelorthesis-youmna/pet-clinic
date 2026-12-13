@@ -11,7 +11,7 @@
     {
       "file": "src/main/java/org/springframework/samples/petclinic/model/BaseEntity.java",
       "old": "Simple JavaBean domain object with an id property. Used as a base class for objects",
-      "new": "Simple JavaBean domain object with an identifier property. Used as a base class for objects",
+      "new": "Simple JavaBean domain object with an ID property. Used as a base class for objects",
       "role": "harmless"
     },
     {
