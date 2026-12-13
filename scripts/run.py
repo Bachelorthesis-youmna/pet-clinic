@@ -62,7 +62,7 @@ def create_branch(case_id):
         "-v", f"{REPO}:/workspace",
         "-w", "/workspace",
         "maven:3.9-eclipse-temurin-21",
-        "mvn", "-B", "test"
+        "mvn", "-B", "clean", "test",
     ]
 
     with (output / "build.log").open("w", encoding="utf-8") as log:
