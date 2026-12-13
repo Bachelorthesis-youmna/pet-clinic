@@ -24,7 +24,7 @@ import javax.xml.bind.annotation.XmlElement;
 import java.util.*;
 
 /**
- * Simple JavaBean domain object representing a veterinarian.
+ * Simple JavaBean domain entity representing a veterinarian.
  *
  * @author Ken Krebs
  * @author Juergen Hoeller
