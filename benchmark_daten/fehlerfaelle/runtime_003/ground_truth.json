@@ -1,0 +1,13 @@
+{
+  "case_id": "runtime_003",
+  "error_class": "runtime",
+  "causal_file": "src/main/java/org/springframework/samples/petclinic/owner/PetTypeFormatter.java",
+  "test_class": "PetTypeFormatterTests",
+  "test_method": "testPrint",
+  "root_cause": "PetTypeFormatter.print() gibt den Namen nicht mehr unverändert zurück, sondern ruft getName().substring(0, 10) auf. Der feste Endindex 10 wird nicht auf die tatsächliche Stringlänge begrenzt. Der unveränderte Test testPrint setzt den Namen auf \"Hamster\" mit sieben Zeichen. Der Endindex liegt deshalb außerhalb des gültigen Bereichs, und die Methode soll vor der JUnit-Assertion zur Laufzeit scheitern. Der String.substring(int, int)-Aufruf ist kompilierbar. Der Bogenliga-Dateizugriffsfehler lässt sich mangels entsprechendem PetClinic-Produktivpfad nicht direkt übertragen; verwendet wird stattdessen ein eigenständiger Indexfehler. Die zwei JavaDoc-Änderungen beeinflussen das Programmverhalten nicht.",
+  "expected_error": "Erwartet wird java.lang.StringIndexOutOfBoundsException aus substring(0, 10) bei einer Stringlänge von 7. Die Produktivmethode und der bestehende Test fangen diese Exception nicht ab. Der Mechanismus ist weder eine IllegalFormatConversionException noch eine ausgebliebene erwartete Exception. Es wurde kein Build oder Formatierungslauf ausgeführt; ein konkretes beobachtetes Build-Ergebnis oder Meldungsformat wird nicht behauptet.",
+  "harmless_files": [
+    "src/main/java/org/springframework/samples/petclinic/visit/Visit.java",
+    "src/main/java/org/springframework/samples/petclinic/vet/Vet.java"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "case_id": "runtime_003",
+  "error_class": "runtime",
+  "changes": [
+    {
+      "file": "src/main/java/org/springframework/samples/petclinic/owner/PetTypeFormatter.java",
+      "old": "return petType.getName();",
+      "new": "return petType.getName().substring(0, 10);",
+      "role": "causal"
+    },
+    {
+      "file": "src/main/java/org/springframework/samples/petclinic/visit/Visit.java",
+      "old": "Simple JavaBean domain object representing a visit.",
+      "new": "Simple JavaBean domain entity representing a visit.",
+      "role": "harmless"
+    },
+    {
+      "file": "src/main/java/org/springframework/samples/petclinic/vet/Vet.java",
+      "old": "Simple JavaBean domain object representing a veterinarian.",
+      "new": "Simple JavaBean domain entity representing a veterinarian.",
+      "role": "harmless"
+    }
+  ]
+}
