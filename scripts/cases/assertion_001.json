@@ -1,0 +1,24 @@
+{
+  "case_id": "assertion_001",
+  "error_class": "assertion",
+  "changes": [
+    {
+      "file": "src/test/java/org/springframework/samples/petclinic/owner/PetTypeFormatterTests.java",
+      "old": "assertThat(petTypeName).isEqualTo(\"Hamster\");",
+      "new": "assertThat(petTypeName).isEqualTo(\"Dog\");",
+      "role": "causal"
+    },
+    {
+      "file": "src/main/java/org/springframework/samples/petclinic/model/BaseEntity.java",
+      "old": "Simple JavaBean domain object with an id property. Used as a base class for objects",
+      "new": "Simple JavaBean domain object with an identifier property. Used as a base class for objects",
+      "role": "harmless"
+    },
+    {
+      "file": "src/main/java/org/springframework/samples/petclinic/model/Person.java",
+      "old": "Simple JavaBean domain object representing an person.",
+      "new": "Simple JavaBean domain object representing a person.",
+      "role": "harmless"
+    }
+  ]
+}
