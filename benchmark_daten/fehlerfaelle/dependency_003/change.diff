@@ -1,0 +1,39 @@
+diff --git a/pom.xml b/pom.xml
+index b384c5e..12d723e 100644
+--- a/pom.xml
++++ b/pom.xml
+@@ -10,7 +10,7 @@
+   <parent>
+     <groupId>org.springframework.boot</groupId>
+     <artifactId>spring-boot-starter-parent</artifactId>
+-    <version>2.5.5</version>
++    <version>3.1.0</version>
+   </parent>
+   <name>petclinic</name>
+ 
+diff --git a/src/main/java/org/springframework/samples/petclinic/owner/Pet.java b/src/main/java/org/springframework/samples/petclinic/owner/Pet.java
+index 2b68005..4f2f350 100755
+--- a/src/main/java/org/springframework/samples/petclinic/owner/Pet.java
++++ b/src/main/java/org/springframework/samples/petclinic/owner/Pet.java
+@@ -38,7 +38,7 @@ import org.springframework.samples.petclinic.model.NamedEntity;
+ import org.springframework.samples.petclinic.visit.Visit;
+ 
+ /**
+- * Simple business object representing a pet.
++ * Simple business entity representing a pet.
+  *
+  * @author Ken Krebs
+  * @author Juergen Hoeller
+diff --git a/src/main/java/org/springframework/samples/petclinic/vet/Vets.java b/src/main/java/org/springframework/samples/petclinic/vet/Vets.java
+index 961e5c0..b218172 100644
+--- a/src/main/java/org/springframework/samples/petclinic/vet/Vets.java
++++ b/src/main/java/org/springframework/samples/petclinic/vet/Vets.java
+@@ -21,7 +21,7 @@ import java.util.ArrayList;
+ import java.util.List;
+ 
+ /**
+- * Simple domain object representing a list of veterinarians. Mostly here to be used for
++ * Simple domain object representing a list of veterinarians. Mainly here to be used for
+  * the 'vets' {@link org.springframework.web.servlet.view.xml.MarshallingView}.
+  *
+  * @author Arjen Poutsma
