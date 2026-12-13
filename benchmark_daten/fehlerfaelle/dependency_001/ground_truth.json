@@ -1,0 +1,11 @@
+{
+  "case_id": "dependency_001",
+  "error_class": "dependency",
+  "causal_file": "pom.xml",
+  "root_cause": "Die Property webjars-jquery.version wird von 2.2.4 auf 2.2.4-benchmark-missing-dependency-001 geändert. Sie bestimmt die Version der vorhandenen Dependency org.webjars:jquery; das Layout verwendet deren jquery.min.js. Die neue Version ist auf Maven Central nicht verfügbar: POM und JAR lieferten bei der lesenden Prüfung am 2026-12-13 HTTP 404, während das Original-POM für 2.2.4 HTTP 200 lieferte. Maven soll deshalb bei der Abhängigkeitsauflösung scheitern, nicht wegen eines Java-Compiler- oder Testfehlers. Die beiden JavaDoc-Änderungen beeinflussen den Build nicht.",
+  "expected_error": "Erwartet wird Could not find artifact org.webjars:jquery:jar:2.2.4-benchmark-missing-dependency-001 in central (https://repo.maven.apache.org/maven2). Die genaue Formulierung kann bei einer gecachten fehlgeschlagenen Auflösung abweichen. Voraussetzung ist, dass das Artefakt nicht lokal installiert oder durch ein zusätzliches Repository bereitgestellt wurde. Kein Maven-Build ausgeführt; ein tatsächliches Build-Ergebnis wird nicht behauptet.",
+  "harmless_files": [
+    "src/main/java/org/springframework/samples/petclinic/model/NamedEntity.java",
+    "src/main/java/org/springframework/samples/petclinic/vet/Specialty.java"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "case_id": "dependency_001",
+  "error_class": "dependency",
+  "changes": [
+    {
+      "file": "pom.xml",
+      "old": "<webjars-jquery.version>2.2.4</webjars-jquery.version>",
+      "new": "<webjars-jquery.version>2.2.4-benchmark-missing-dependency-001</webjars-jquery.version>",
+      "role": "causal"
+    },
+    {
+      "file": "src/main/java/org/springframework/samples/petclinic/model/NamedEntity.java",
+      "old": "a base class for objects needing these properties.",
+      "new": "a base class for objects sharing these properties.",
+      "role": "harmless"
+    },
+    {
+      "file": "src/main/java/org/springframework/samples/petclinic/vet/Specialty.java",
+      "old": "Models a {@link Vet Vet's} specialty (for example, dentistry).",
+      "new": "Models a {@link Vet Vet's} specialty (for example, radiology).",
+      "role": "harmless"
+    }
+  ]
+}
