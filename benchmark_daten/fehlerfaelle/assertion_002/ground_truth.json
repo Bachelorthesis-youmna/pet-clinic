@@ -1,0 +1,13 @@
+{
+  "case_id": "assertion_002",
+  "error_class": "assertion",
+  "causal_file": "src/main/java/org/springframework/samples/petclinic/owner/PetTypeFormatter.java",
+  "test_class": "PetTypeFormatterTests",
+  "test_method": "testPrint",
+  "root_cause": "In der vorhandenen Produktivmethode PetTypeFormatter.print() wird vor der Rückgabe die Java-Assertion assert petType.getName().length() <= 5 : \"Pet type name is too long\"; eingefügt. Die neue Längenbeschränkung weist den bisher zulässigen Namen \"Hamster\" mit sieben Zeichen zurück. Der unveränderte JUnit-Test testPrint setzt genau diesen Namen und ruft print() auf; die Programm-Assertion soll deshalb vor der bestehenden JUnit-Assertion fehlschlagen. Über den Spring-Boot-Parent 2.5.5 wird Surefire 2.22.2 verwendet, dessen Plugin-Deskriptor enableAssertions=true und forkCount=1 vorgibt; im geprüften Projekt wurde keine Abschaltung gefunden. Die beiden Zusatzänderungen betreffen ausschließlich JavaDoc-Texte. Dies ist eine statische Prüfung, kein beobachtetes Build-Ergebnis.",
+  "expected_error": "Erwartet wird java.lang.AssertionError: Pet type name is too long aus PetTypeFormatter.print() beim Aufruf durch PetTypeFormatterTests.testPrint(). Die Meldung ist im eingefügten assert festgelegt; ein tatsächlicher Build-Log wurde noch nicht erzeugt. Unter mvn -B clean test mit den geprüften Surefire-Standardeinstellungen wird BUILD FAILURE erwartet.",
+  "harmless_files": [
+    "src/main/java/org/springframework/samples/petclinic/model/NamedEntity.java",
+    "src/main/java/org/springframework/samples/petclinic/vet/Specialty.java"
+  ]
+}
