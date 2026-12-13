@@ -1,0 +1,11 @@
+{
+  "case_id": "compilation_003",
+  "error_class": "compilation",
+  "causal_file": "src/main/java/org/springframework/samples/petclinic/model/NamedEntity.java",
+  "root_cause": "In NamedEntity.getName() wird das abschließende Semikolon der bestehenden Anweisung return this.name; entfernt. Eine Java-return-Anweisung muss mit einem Semikolon abgeschlossen werden; der geänderte Produktionscode ist deshalb syntaktisch ungültig. Es werden weder eine Methode umbenannt noch ein Import verändert. Die beiden gleich langen JavaDoc-Ersetzungen in Pet.java und Vets.java verändern weder Programmlogik noch Kommentarformatierung.",
+  "expected_error": "Erwarteter Java-Compilerfehler: ';' expected an der geänderten return-Anweisung in NamedEntity.getName(). Da Spring JavaFormat in der validate-Phase vor der Kompilierung ausgeführt wird, muss der tatsächliche erste Abbruchschritt anhand des späteren Build-Logs überprüft werden. Es wurde kein Build ausgeführt; eine konkrete beobachtete Meldung wird nicht behauptet.",
+  "harmless_files": [
+    "src/main/java/org/springframework/samples/petclinic/owner/Pet.java",
+    "src/main/java/org/springframework/samples/petclinic/vet/Vets.java"
+  ]
+}
