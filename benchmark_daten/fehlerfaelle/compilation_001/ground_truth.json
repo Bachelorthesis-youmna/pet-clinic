@@ -1,0 +1,11 @@
+{
+  "case_id": "compilation_001",
+  "error_class": "compilation",
+  "causal_file": "src/main/java/org/springframework/samples/petclinic/model/BaseEntity.java",
+  "root_cause": "Die vorhandene Methode BaseEntity.isNew() wird in isNewEntity() umbenannt, ohne die Aufrufstellen anzupassen. Unter anderem Owner.java, PetController.java und PetValidator.java rufen weiterhin die bisherige, geerbte Methode isNew() auf. Diese Aufrufe können nach der Umbenennung nicht mehr aufgelöst werden. Die beiden JavaDoc-Änderungen in Visit.java und Vet.java beeinflussen die Programmlogik nicht.",
+  "expected_error": "Erwartet wird ein Java-Kompilierungsfehler cannot find symbol für die Methode isNew() an den unveränderten Aufrufstellen. Der konkrete Build-Log wurde noch nicht erzeugt; es wurde kein Maven-Build ausgeführt.",
+  "harmless_files": [
+    "src/main/java/org/springframework/samples/petclinic/visit/Visit.java",
+    "src/main/java/org/springframework/samples/petclinic/vet/Vet.java"
+  ]
+}

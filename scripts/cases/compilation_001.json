@@ -1,0 +1,24 @@
+{
+  "case_id": "compilation_001",
+  "error_class": "compilation",
+  "changes": [
+    {
+      "file": "src/main/java/org/springframework/samples/petclinic/model/BaseEntity.java",
+      "old": "public boolean isNew() {",
+      "new": "public boolean isNewEntity() {",
+      "role": "causal"
+    },
+    {
+      "file": "src/main/java/org/springframework/samples/petclinic/visit/Visit.java",
+      "old": "Simple JavaBean domain object representing a visit.",
+      "new": "Simple JavaBean domain entity representing a visit.",
+      "role": "harmless"
+    },
+    {
+      "file": "src/main/java/org/springframework/samples/petclinic/vet/Vet.java",
+      "old": "Simple JavaBean domain object representing a veterinarian.",
+      "new": "Simple JavaBean domain entity representing a veterinarian.",
+      "role": "harmless"
+    }
+  ]
+}
