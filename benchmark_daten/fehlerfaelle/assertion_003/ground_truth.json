@@ -1,0 +1,14 @@
+{
+  "case_id": "assertion_003",
+  "error_class": "assertion",
+  "causal_file": "src/main/java/org/springframework/samples/petclinic/model/Person.java",
+  "test_class": "ValidatorTests",
+  "test_method": "shouldNotValidateWhenFirstNameEmpty",
+  "specification": "Ein leerer Vorname ist ungültig. Bei firstName=\"\" und lastName=\"smith\" erwartet der bestehende Test genau eine Bean-Validation-Verletzung für firstName.",
+  "root_cause": "Die Produktionsvalidierung von Person.firstName wird von @NotEmpty auf @javax.validation.constraints.NotNull abgeschwächt. NotNull erlaubt den leeren String, solange er nicht null ist. Der unveränderte Test setzt firstName auf \"\" und lastName auf \"smith\"; die geänderte Validierung ergibt deshalb keine Verletzung mehr. Die bestehende AssertJ-Prüfung assertThat(constraintViolations).hasSize(1) soll fehlschlagen. Die NotEmpty-Prüfung des Nachnamens bleibt unverändert; der vollständig qualifizierte NotNull-Name benötigt keinen zusätzlichen Import. Die zwei JavaDoc-änderungen beeinflussen die Validierung nicht.",
+  "expected_error": "Erwartet wird ein AssertJ-Assertion-Fehler bei hasSize(1), weil die Menge der Validierungsverletzungen 0 statt 1 Eintrag enthält. Es wird keine neue Java-assert-Anweisung und keine künstliche Exception eingefügt. Ein konkreter Exception-Typ oder Meldungstext wird nicht als beobachtet behauptet; es wurde kein Build gestartet.",
+  "harmless_files": [
+    "src/main/java/org/springframework/samples/petclinic/owner/Pet.java",
+    "src/main/java/org/springframework/samples/petclinic/vet/Vets.java"
+  ]
+}
