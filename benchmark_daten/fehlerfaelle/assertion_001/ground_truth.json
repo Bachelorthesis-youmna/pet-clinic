@@ -1,0 +1,13 @@
+{
+  "case_id": "assertion_001",
+  "error_class": "assertion",
+  "causal_file": "src/test/java/org/springframework/samples/petclinic/owner/PetTypeFormatterTests.java",
+  "test_class": "PetTypeFormatterTests",
+  "test_method": "testPrint",
+  "root_cause": "In testPrint wird der erwartete Wert der bestehenden AssertJ-Assertion von \"Hamster\" auf \"Dog\" geändert. Das Testobjekt erhält weiterhin den Namen \"Hamster\", und PetTypeFormatter.print() liefert diesen unverändert zurück. Deshalb stimmen der geänderte Erwartungswert und das tatsächliche Ergebnis nicht überein. Die beiden JavaDoc-Änderungen beeinflussen das Programmverhalten nicht.",
+  "expected_error": "Erwartet wird ein AssertJ-Assertion-Fehler beim Stringvergleich: Die Assertion erwartet \"Dog\", erhält aber \"Hamster\". Der genaue Exception-Typ und der konkrete Meldungstext werden nach der Fehlerinjektion anhand des Build-Logs überprüft; bisher wurde kein Build ausgeführt.",
+  "harmless_files": [
+    "src/main/java/org/springframework/samples/petclinic/model/BaseEntity.java",
+    "src/main/java/org/springframework/samples/petclinic/model/Person.java"
+  ]
+}
