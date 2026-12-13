@@ -1,0 +1,11 @@
+{
+  "case_id": "configuration_003",
+  "error_class": "configuration",
+  "causal_file": "pom.xml",
+  "root_cause": "In der aktiven Ausführung des jacoco-maven-plugin 0.8.5 wird das Goal prepare-agent zu prepare-agnet vertippt. Der lokal geprüfte Plugin-Deskriptor enthält prepare-agent mit der Standardphase initialize, jedoch kein prepare-agnet. Beim Erstellen des Buildplans für den bestehenden Docker-Runner (mvn -B clean test -Dmaven.compiler.release=8 unter JDK 21) soll Maven das konfigurierte Goal deshalb nicht auflösen können und vor Kompilierung und Tests abbrechen. Das POM bleibt gültiges XML; Java-Release, Surefire-Konfiguration, Plugin-Version und Dependency-Versionen bleiben unverändert. Die zwei JavaDoc-Änderungen beeinflussen den Build nicht.",
+  "expected_error": "Erwartet wird ein Maven-Goal-Auflösungsfehler wie Could not find goal 'prepare-agnet' in plugin org.jacoco:jacoco-maven-plugin:0.8.5 among available goals und BUILD FAILURE. Ursache ist der ungültige Goal-Name im POM, kein Netzwerkproblem. Es wurde kein Build ausgeführt; die Meldung beschreibt das erwartete Ergebnis.",
+  "harmless_files": [
+    "src/main/java/org/springframework/samples/petclinic/owner/Pet.java",
+    "src/main/java/org/springframework/samples/petclinic/vet/Vets.java"
+  ]
+}
