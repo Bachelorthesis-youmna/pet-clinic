@@ -1,0 +1,11 @@
+{
+  "case_id": "compilation_002",
+  "error_class": "compilation",
+  "causal_file": "src/main/java/org/springframework/samples/petclinic/vet/Vet.java",
+  "root_cause": "Im Import von Person in Vet.java wird das vorhandene Package org.springframework.samples.petclinic.model durch org.springframework.samples.petclinic.models ersetzt. Dieses Package existiert im Projekt nicht. Der Import kann deshalb nicht aufgelöst werden; auch die unveränderte Deklaration Vet extends Person kann Folgefehler verursachen. Die beiden JavaDoc-Änderungen in NamedEntity.java und Specialty.java beeinflussen die Programmlogik nicht.",
+  "expected_error": "Erwartet wird package org.springframework.samples.petclinic.models does not exist. Weitere cannot-find-symbol-Meldungen für Person oder davon abhängige Aufrufe sind mögliche Folgefehler derselben Importänderung. Es wurde kein Maven-Build ausgeführt; die tatsächliche Compilerdiagnose wird später anhand des Build-Logs überprüft.",
+  "harmless_files": [
+    "src/main/java/org/springframework/samples/petclinic/model/NamedEntity.java",
+    "src/main/java/org/springframework/samples/petclinic/vet/Specialty.java"
+  ]
+}

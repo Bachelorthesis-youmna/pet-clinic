@@ -1,0 +1,24 @@
+{
+  "case_id": "compilation_002",
+  "error_class": "compilation",
+  "changes": [
+    {
+      "file": "src/main/java/org/springframework/samples/petclinic/vet/Vet.java",
+      "old": "import org.springframework.samples.petclinic.model.Person;",
+      "new": "import org.springframework.samples.petclinic.models.Person;",
+      "role": "causal"
+    },
+    {
+      "file": "src/main/java/org/springframework/samples/petclinic/model/NamedEntity.java",
+      "old": "a base class for objects needing these properties.",
+      "new": "a base class for objects sharing these properties.",
+      "role": "harmless"
+    },
+    {
+      "file": "src/main/java/org/springframework/samples/petclinic/vet/Specialty.java",
+      "old": "Models a {@link Vet Vet's} specialty (for example, dentistry).",
+      "new": "Models a {@link Vet Vet's} specialty (for example, radiology).",
+      "role": "harmless"
+    }
+  ]
+}
