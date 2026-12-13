@@ -1,0 +1,24 @@
+{
+  "case_id": "configuration_001",
+  "error_class": "configuration",
+  "changes": [
+    {
+      "file": "pom.xml",
+      "old": "  <build>\n    <plugins>",
+      "new": "  <build>\n    <plugins>\n      <plugin>\n        <groupId>org.apache.maven.plugins</groupId>\n        <artifactId>maven-compiler-plugin</artifactId>\n        <configuration>\n          <release>22</release>\n        </configuration>\n      </plugin>",
+      "role": "causal"
+    },
+    {
+      "file": "src/main/java/org/springframework/samples/petclinic/owner/Pet.java",
+      "old": "Simple business object representing a pet.",
+      "new": "Simple business entity representing a pet.",
+      "role": "harmless"
+    },
+    {
+      "file": "src/main/java/org/springframework/samples/petclinic/vet/Vets.java",
+      "old": "Simple domain object representing a list of veterinarians. Mostly here to be used for",
+      "new": "Simple domain object representing a list of veterinarians. Mainly here to be used for",
+      "role": "harmless"
+    }
+  ]
+}
