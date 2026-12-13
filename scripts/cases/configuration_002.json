@@ -1,0 +1,24 @@
+{
+  "case_id": "configuration_002",
+  "error_class": "configuration",
+  "changes": [
+    {
+      "file": "pom.xml",
+      "old": "  <build>\n    <plugins>",
+      "new": "  <build>\n    <plugins>\n      <plugin>\n        <groupId>org.apache.maven.plugins</groupId>\n        <artifactId>maven-surefire-plugin</artifactId>\n        <configuration>\n          <forkedProcessTimeoutInSeconds>not-a-number</forkedProcessTimeoutInSeconds>\n        </configuration>\n      </plugin>",
+      "role": "causal"
+    },
+    {
+      "file": "src/main/java/org/springframework/samples/petclinic/model/NamedEntity.java",
+      "old": "a base class for objects needing these properties.",
+      "new": "a base class for objects sharing these properties.",
+      "role": "harmless"
+    },
+    {
+      "file": "src/main/java/org/springframework/samples/petclinic/vet/Specialty.java",
+      "old": "Models a {@link Vet Vet's} specialty (for example, dentistry).",
+      "new": "Models a {@link Vet Vet's} specialty (for example, radiology).",
+      "role": "harmless"
+    }
+  ]
+}
