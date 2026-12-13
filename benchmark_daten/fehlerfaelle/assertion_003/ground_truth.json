@@ -1,0 +1,13 @@
+{
+  "case_id": "assertion_003",
+  "error_class": "assertion",
+  "causal_file": "src/test/java/org/springframework/samples/petclinic/model/ValidatorTests.java",
+  "test_class": "ValidatorTests",
+  "test_method": "shouldNotValidateWhenFirstNameEmpty",
+  "root_cause": "Die bestehende AssertJ-Assertion für violation.getPropertyPath().toString() erwartet nach der Änderung \"lastName\" statt \"firstName\". Der Test setzt firstName auf den leeren String und lastName auf \"smith\". Beide Eigenschaften tragen in Person die Annotation @NotEmpty; nur firstName verletzt diese Bedingung. Die ermittelte Verletzung betrifft deshalb weiterhin firstName. Der geänderte Erwartungswert lastName ist falsch. Die beiden JavaDoc-Änderungen in Pet.java und Vets.java beeinflussen die Validierung nicht.",
+  "expected_error": "Erwartet wird ein AssertJ-Assertion-Fehler beim Vergleich des Property-Pfads: erwartet wird \"lastName\", tatsächlich ergibt sich \"firstName\". Ein konkreter Exception-Typ oder Meldungstext wird nicht vorweggenommen. Für diesen Fall wurde kein Build ausgeführt; die Bestätigung erfolgt später anhand des Build-Logs.",
+  "harmless_files": [
+    "src/main/java/org/springframework/samples/petclinic/owner/Pet.java",
+    "src/main/java/org/springframework/samples/petclinic/vet/Vets.java"
+  ]
+}
