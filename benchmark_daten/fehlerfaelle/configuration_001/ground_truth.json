@@ -3,7 +3,7 @@
   "error_class": "configuration",
   "causal_file": "pom.xml",
   "root_cause": "Das maven-compiler-plugin wird im aktiven Build explizit mit release=22 konfiguriert. Der vorhandene Runner verwendet maven:3.9-eclipse-temurin-21 (JDK 21), dessen javac Release 22 nicht unterst?tzt. Der feste Plugin-Konfigurationswert 22 hat Vorrang vor der vom Runner ?bergebenen Property -Dmaven.compiler.release=8. Die Plugin-Version bleibt durch den bestehenden Spring-Boot-Parent verwaltet. Ursache ist eine nicht unterst?tzte Java-Zielversion in der Build-Konfiguration, keine ?nderung des Java-Quellcodes oder der Dependencies. Der Fehler tritt beim Compiler-Aufruf vor der Testausf?hrung auf. Die zwei JavaDoc-?nderungen sind unabh?ngig und ohne Einfluss auf die Programmlogik.",
-  "expected_error": "Erwartet wird beim maven-compiler-plugin ein Fehler wie error: release version 22 not supported (gegebenenfalls mit Fatal error compiling). Erwartet wird BUILD FAILURE unter dem vorhandenen JDK-21-Runner; ein Build wurde nicht ausgef?hrt. Die Einordnung als configuration erfolgt anhand der urs?chlichen POM-?nderung, auch wenn die Meldung aus dem Compiler stammt.",
+  "expected_error": "Beim Maven-Build wurde der erwartete Fehler 'Fatal error compiling: error: release version 22 not supported' bestätigt. Der Build schlug beim maven-compiler-plugin fehl, da der JDK-21-Runner das konfigurierte Java-Release 22 nicht unterstützt. Die Einordnung als configuration erfolgt anhand der ursächlichen POM-Änderung, auch wenn die Fehlermeldung vom Compiler stammt.",
   "harmless_files": [
     "src/main/java/org/springframework/samples/petclinic/owner/Pet.java",
     "src/main/java/org/springframework/samples/petclinic/vet/Vets.java"
