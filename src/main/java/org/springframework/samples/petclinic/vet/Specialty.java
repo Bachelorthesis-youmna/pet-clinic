@@ -22,7 +22,7 @@ import javax.persistence.Table;
 import java.io.Serializable;
 
 /**
- * Models a {@link Vet Vet's} specialty (for example, dentistry).
+ * Models a {@link Vet Vet's} specialty (for example, radiology).
  *
  * @author Juergen Hoeller
  */
