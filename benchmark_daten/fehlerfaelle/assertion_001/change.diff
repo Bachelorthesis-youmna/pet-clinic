@@ -1,0 +1,39 @@
+﻿diff --git a/src/main/java/org/springframework/samples/petclinic/model/BaseEntity.java b/src/main/java/org/springframework/samples/petclinic/model/BaseEntity.java
+index 3b47a95..37de1de 100644
+--- a/src/main/java/org/springframework/samples/petclinic/model/BaseEntity.java
++++ b/src/main/java/org/springframework/samples/petclinic/model/BaseEntity.java
+@@ -22,7 +22,7 @@ import javax.persistence.MappedSuperclass;
+ import java.io.Serializable;
+ 
+ /**
+- * Simple JavaBean domain object with an id property. Used as a base class for objects
++ * Simple JavaBean domain object with an ID property. Used as a base class for objects
+  * needing this property.
+  *
+  * @author Ken Krebs
+diff --git a/src/main/java/org/springframework/samples/petclinic/model/Person.java b/src/main/java/org/springframework/samples/petclinic/model/Person.java
+index 15fabac..2e48738 100644
+--- a/src/main/java/org/springframework/samples/petclinic/model/Person.java
++++ b/src/main/java/org/springframework/samples/petclinic/model/Person.java
+@@ -20,7 +20,7 @@ import javax.persistence.MappedSuperclass;
+ import javax.validation.constraints.NotEmpty;
+ 
+ /**
+- * Simple JavaBean domain object representing an person.
++ * Simple JavaBean domain object representing a person.
+  *
+  * @author Ken Krebs
+  */
+diff --git a/src/test/java/org/springframework/samples/petclinic/owner/PetTypeFormatterTests.java b/src/test/java/org/springframework/samples/petclinic/owner/PetTypeFormatterTests.java
+index 1c0c01b..ea82566 100644
+--- a/src/test/java/org/springframework/samples/petclinic/owner/PetTypeFormatterTests.java
++++ b/src/test/java/org/springframework/samples/petclinic/owner/PetTypeFormatterTests.java
+@@ -55,7 +55,7 @@ class PetTypeFormatterTests {
+ 		PetType petType = new PetType();
+ 		petType.setName("Hamster");
+ 		String petTypeName = this.petTypeFormatter.print(petType, Locale.ENGLISH);
+-		assertThat(petTypeName).isEqualTo("Hamster");
++		assertThat(petTypeName).isEqualTo("Dog");
+ 	}
+ 
+ 	@Test

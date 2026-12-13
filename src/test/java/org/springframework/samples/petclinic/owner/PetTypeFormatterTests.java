@@ -55,7 +55,7 @@ class PetTypeFormatterTests {
 		PetType petType = new PetType();
 		petType.setName("Hamster");
 		String petTypeName = this.petTypeFormatter.print(petType, Locale.ENGLISH);
-		assertThat(petTypeName).isEqualTo("Hamster");
+		assertThat(petTypeName).isEqualTo("Dog");
 	}
 
 	@Test
