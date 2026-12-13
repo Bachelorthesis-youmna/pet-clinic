@@ -1,0 +1,11 @@
+{
+  "case_id": "dependency_002",
+  "error_class": "dependency",
+  "causal_file": "pom.xml",
+  "root_cause": "Die bestehende Dependency org.webjars:jquery erh?lt f?lschlich den Classifier jdk17. Die ver?ffentlichte Version 2.2.4 bleibt unver?ndert, Maven fordert nun jedoch jquery-2.2.4-jdk17.jar statt jquery-2.2.4.jar an. Die lesende Maven-Central-Pr?fung am 2026-12-13 ergab HTTP 200 f?r das normale POM und JAR, aber HTTP 404 f?r das Classifier-JAR. Erwartet ist ein Abh?ngigkeitsaufl?sungsfehler, kein Java-Compiler- oder Testfehler. Anders als bei dependency_001 fehlt nicht die Version, sondern die angeforderte Artefaktvariante. Bogenligas bin?re Mockito-/Byte-Buddy-Inkompatibilit?t wird nicht ?bernommen, weil sie erst w?hrend der Tests scheitert und damit der hier verlangten fr?hen Fehlerphase widerspricht. Die zwei JavaDoc-?nderungen beeinflussen den Build nicht.",
+  "expected_error": "Erwartet wird Could not find artifact org.webjars:jquery:jar:jdk17:2.2.4 in central (https://repo.maven.apache.org/maven2). Die genaue Formulierung kann bei gecachten fehlgeschlagenen Aufl?sungen abweichen. Voraussetzung ist, dass das Classifier-Artefakt nicht lokal installiert oder von einem zus?tzlichen Repository bereitgestellt wurde. Kein Maven-Build ausgef?hrt; ein tats?chliches Build-Ergebnis wird nicht behauptet.",
+  "harmless_files": [
+    "src/main/java/org/springframework/samples/petclinic/visit/Visit.java",
+    "src/main/java/org/springframework/samples/petclinic/vet/Vet.java"
+  ]
+}
