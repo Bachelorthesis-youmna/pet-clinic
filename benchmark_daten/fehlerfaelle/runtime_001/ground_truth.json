@@ -1,0 +1,13 @@
+{
+  "case_id": "runtime_001",
+  "error_class": "runtime",
+  "causal_file": "src/main/java/org/springframework/samples/petclinic/owner/PetTypeFormatter.java",
+  "test_class": "PetTypeFormatterTests",
+  "test_method": "testPrint",
+  "root_cause": "PetTypeFormatter.print() gibt den Tierartnamen nicht mehr direkt zurück, sondern übergibt ihn als Argument an String.format(\"%d\", petType.getName()). Der Platzhalter %d verlangt einen ganzzahligen Wert, getName() liefert jedoch einen String. Der unveränderte Test testPrint setzt den Namen auf \"Hamster\" und ruft print() auf. Die Formatierung soll deshalb zur Laufzeit vor der JUnit-Assertion scheitern; der String.format-Aufruf ist hinsichtlich der Java-Typprüfung zulässig. Es wird keine künstliche Exception geworfen. Der Bogenliga-GZIP/EOF-Mechanismus lässt sich mangels entsprechendem PetClinic-Produktivpfad nicht direkt übernehmen; dieser Fall verwendet stattdessen eine falsche Formatannahme bei der Textausgabe. Die zwei JavaDoc-Änderungen beeinflussen das Programmverhalten nicht.",
+  "expected_error": "Erwartet wird java.util.IllegalFormatConversionException aus String.format(), weil der numerische Platzhalter %d ein String-Argument erhält. Die Produktivmethode und der bestehende Test fangen diese Exception nicht ab. Es handelt sich nicht um IOException oder EOFException. Ein konkretes Build-Ergebnis wird nicht behauptet: Kein Build oder Formatierungslauf wurde gestartet; die tatsächliche Meldung wird später anhand des Build-Logs überprüft.",
+  "harmless_files": [
+    "src/main/java/org/springframework/samples/petclinic/model/NamedEntity.java",
+    "src/main/java/org/springframework/samples/petclinic/vet/Specialty.java"
+  ]
+}

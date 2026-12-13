@@ -1,0 +1,24 @@
+{
+  "case_id": "runtime_001",
+  "error_class": "runtime",
+  "changes": [
+    {
+      "file": "src/main/java/org/springframework/samples/petclinic/owner/PetTypeFormatter.java",
+      "old": "return petType.getName();",
+      "new": "return String.format(\"%d\", petType.getName());",
+      "role": "causal"
+    },
+    {
+      "file": "src/main/java/org/springframework/samples/petclinic/model/NamedEntity.java",
+      "old": "a base class for objects needing these properties.",
+      "new": "a base class for objects sharing these properties.",
+      "role": "harmless"
+    },
+    {
+      "file": "src/main/java/org/springframework/samples/petclinic/vet/Specialty.java",
+      "old": "Models a {@link Vet Vet's} specialty (for example, dentistry).",
+      "new": "Models a {@link Vet Vet's} specialty (for example, radiology).",
+      "role": "harmless"
+    }
+  ]
+}
