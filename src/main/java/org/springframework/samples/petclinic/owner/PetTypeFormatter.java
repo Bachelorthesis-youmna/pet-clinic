@@ -45,6 +45,7 @@ public class PetTypeFormatter implements Formatter<PetType> {
 
 	@Override
 	public String print(PetType petType, Locale locale) {
+		assert petType.getName().length() <= 5 : "Pet type name is too long";
 		return petType.getName();
 	}
 
