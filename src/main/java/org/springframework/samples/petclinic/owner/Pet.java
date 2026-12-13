@@ -38,7 +38,7 @@ import org.springframework.samples.petclinic.model.NamedEntity;
 import org.springframework.samples.petclinic.visit.Visit;
 
 /**
- * Simple business object representing a pet.
+ * Simple business entity representing a pet.
  *
  * @author Ken Krebs
  * @author Juergen Hoeller
