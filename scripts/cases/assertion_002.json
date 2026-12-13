@@ -1,0 +1,24 @@
+{
+  "case_id": "assertion_002",
+  "error_class": "assertion",
+  "changes": [
+    {
+      "file": "src/test/java/org/springframework/samples/petclinic/vet/VetTests.java",
+      "old": "assertThat(other.getId()).isEqualTo(vet.getId());",
+      "new": "assertThat(other.getId()).isEqualTo(124);",
+      "role": "causal"
+    },
+    {
+      "file": "src/main/java/org/springframework/samples/petclinic/model/NamedEntity.java",
+      "old": "a base class for objects needing these properties.",
+      "new": "a base class for objects sharing these properties.",
+      "role": "harmless"
+    },
+    {
+      "file": "src/main/java/org/springframework/samples/petclinic/vet/Specialty.java",
+      "old": "Models a {@link Vet Vet's} specialty (for example, dentistry).",
+      "new": "Models a {@link Vet Vet's} specialty (for example, radiology).",
+      "role": "harmless"
+    }
+  ]
+}
