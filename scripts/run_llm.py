@@ -16,7 +16,7 @@ PARAMETERS = {"temperature": 0,
               "response_format": {"type": "json_object"}}
 ERROR_CLASSES = ("compilation", "assertion", "runtime", "dependency", "configuration", "unknown")
 CASE_PATTERN = r"(compilation|assertion|runtime|dependency|configuration)_[0-9]{3}"
-PROMPT_VERSION = "pilot-4"
+PROMPT_VERSION = "pilot-1"
 
 FIRST_LINES, LAST_LINES = 40, 160
 MAX_LOG_CHARS, MAX_REPORT_CHARS = 24000, 16000
