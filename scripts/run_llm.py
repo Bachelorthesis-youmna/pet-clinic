@@ -1,6 +1,7 @@
 import argparse
 import hashlib
 import json
+from logging import log
 import os
 from pathlib import Path
 import re
@@ -82,7 +83,10 @@ def load_benchmark_case_from_git(case_id):
     
     lines = log.splitlines()
 
-    if "BUILD FAILURE" not in log:
+    has_build_failure = "BUILD FAILURE" in log
+    has_pom_error = "[ERROR] The build could not read" in log
+
+    if not (has_build_failure or has_pom_error):
         raise ValueError(f"{case_id}: Kein Build-Fehler gefunden")
 
     if not diff.strip():
