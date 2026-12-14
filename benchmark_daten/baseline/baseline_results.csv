@@ -1,0 +1,16 @@
+﻿case_id;true_class;predicted_class;class_correct;true_file;predicted_file;file_correct
+assertion_001;assertion;unknown;False;src/test/java/org/springframework/samples/petclinic/owner/PetTypeFormatterTests.java;;False
+assertion_002;assertion;unknown;False;src/main/java/org/springframework/samples/petclinic/owner/PetTypeFormatter.java;;False
+assertion_003;assertion;unknown;False;src/main/java/org/springframework/samples/petclinic/model/Person.java;;False
+compilation_001;compilation;compilation;True;src/main/java/org/springframework/samples/petclinic/model/BaseEntity.java;src/main/java/org/springframework/samples/petclinic/owner/PetController.java;False
+compilation_002;compilation;compilation;True;src/main/java/org/springframework/samples/petclinic/vet/Vet.java;src/main/java/org/springframework/samples/petclinic/vet/Vet.java;True
+compilation_003;compilation;compilation;True;src/main/java/org/springframework/samples/petclinic/model/NamedEntity.java;src/main/java/org/springframework/samples/petclinic/model/NamedEntity.java;True
+configuration_001;configuration;compilation;False;pom.xml;;False
+configuration_002;configuration;configuration;True;pom.xml;;False
+configuration_003;configuration;unknown;False;pom.xml;pom.xml;True
+dependency_001;dependency;dependency;True;pom.xml;;False
+dependency_002;dependency;dependency;True;pom.xml;;False
+dependency_003;dependency;unknown;False;pom.xml;pom.xml;True
+runtime_001;runtime;unknown;False;src/main/java/org/springframework/samples/petclinic/owner/PetTypeFormatter.java;;False
+runtime_002;runtime;unknown;False;src/main/java/org/springframework/samples/petclinic/owner/PetTypeFormatter.java;;False
+runtime_003;runtime;unknown;False;src/main/java/org/springframework/samples/petclinic/owner/PetTypeFormatter.java;;False
