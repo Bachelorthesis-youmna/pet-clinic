@@ -1,0 +1,8 @@
+-------------------------------------------------------------------------------
+Test set: org.springframework.samples.petclinic.owner.PetTypeFormatterTests
+-------------------------------------------------------------------------------
+Tests run: 3, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.189 s <<< FAILURE! - in org.springframework.samples.petclinic.owner.PetTypeFormatterTests
+testPrint  Time elapsed: 0.026 s  <<< ERROR!
+java.util.IllegalFormatConversionException: d != java.lang.String
+	at org.springframework.samples.petclinic.owner.PetTypeFormatterTests.testPrint(PetTypeFormatterTests.java:57)
+
