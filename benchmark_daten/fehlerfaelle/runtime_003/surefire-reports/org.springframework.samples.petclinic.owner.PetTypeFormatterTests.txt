@@ -1,0 +1,8 @@
+-------------------------------------------------------------------------------
+Test set: org.springframework.samples.petclinic.owner.PetTypeFormatterTests
+-------------------------------------------------------------------------------
+Tests run: 3, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.653 s <<< FAILURE! - in org.springframework.samples.petclinic.owner.PetTypeFormatterTests
+testPrint  Time elapsed: 0.064 s  <<< ERROR!
+java.lang.StringIndexOutOfBoundsException: Range [0, 10) out of bounds for length 7
+	at org.springframework.samples.petclinic.owner.PetTypeFormatterTests.testPrint(PetTypeFormatterTests.java:57)
+
