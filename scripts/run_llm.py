@@ -115,6 +115,19 @@ def limit_lines(lines, indices):
 
 
 def extract_surefire_test_results(reports):
+    reports = sorted(
+        reports,
+        key=lambda item: (
+            not (
+                item[0].endswith(".xml")
+                and (
+                    "<failure" in item[1]
+                    or "<error" in item[1]
+                )
+            ),
+            not item[0].endswith(".xml")
+        )
+    )
     extracted = []
     for path, content in reports:
         if len(content) > 2_000_000:
